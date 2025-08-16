@@ -1,0 +1,30 @@
+.stage {
+  width: 360px;
+  height: 360px;
+  background: #f2f2f2;
+  position: relative;
+  border-radius: 8px;
+}
+.square {
+  width: 110px;
+  height: 110px;
+  position: absolute;
+}
+.green {
+  background: #14d67f;
+  right: 50px;
+  bottom: 50px;
+  z-index: 1;
+}
+.blue {
+  background: #7d99ff;
+  right: 120px;
+  bottom: 120px;
+  z-index: 3;
+}
+.red {
+  background: #fa5c57;
+  left: 60px;
+  top: 60px;
+  z-index: 2;
+}
